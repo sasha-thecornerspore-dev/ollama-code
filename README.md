@@ -80,6 +80,14 @@ npm start
 
 There's nothing to `npm install`. See [CONTRIBUTING.md](CONTRIBUTING.md) for development and release steps.
 
+## Agent skills
+
+Using Claude Code, Cursor, Copilot or another agent instead? The model-sizing logic behind the installer is available as a free skill:
+
+- **[Local AI Coding Setup](https://agensi.io/skills/local-ai-coding-setup-the-right-model-for-your-gpu)** (free): checks your hardware, picks the coding model and context size that stay fully on your GPU, installs Ollama, and tests speed and tool calling.
+
+Also by the same author, on Agensi: [Firewall Log Triage](https://agensi.io/skills/firewall-log-triage) and [Court Filing QA](https://www.agensi.io/skills/court-filing-qa-cite-check-before-you-e-file). Ollama Code itself is free, open source and doesn't need any of them.
+
 ## Documentation
 
 - [Install guide](docs/INSTALL.md): every platform, installer options, updating, uninstalling
