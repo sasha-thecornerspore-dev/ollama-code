@@ -95,6 +95,16 @@ Also by the same author, on Agensi: [Firewall Log Triage](https://agensi.io/skil
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
 - [Changelog](CHANGELOG.md) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
+## Support
+
+Ollama Code is free and local-first: it runs entirely on your own hardware, needs no account,
+and phones nothing home.
+
+If it saves you time or money, you can [sponsor the work](https://github.com/sponsors/sasha-thecornerspore-dev).
+Sponsorship pays for the code-signing certificates, test hardware and record fees
+behind these tools. It buys no priority support and no influence over the roadmap —
+bug reports and issues get the same attention either way.
+
 ## License
 
 [MIT](LICENSE). Ollama Code is an independent project and is not affiliated with or endorsed by Ollama or Anthropic. Models you download are covered by their own licenses.
